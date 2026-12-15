@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>热门文章 · Redis 手记</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap top">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="38" height="38">Redis 手记</a>
+      <label id="search-box">
+        <svg class="icon"><use href="/icons.svg#search"/></svg>
+        <input type="search" id="search" placeholder="搜索文章" aria-label="搜索文章" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <span id="status" role="status">连接中</span>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <div class="content">
+      <div class="toolbar">
+        <h1 id="heading">热门文章<svg class="flame"><use href="/icons.svg#flame"/></svg></h1>
+        <a id="back" href="/" hidden><svg class="icon"><use href="/icons.svg#back"/></svg>返回榜单</a>
+        <span class="update-time" id="last-update"></span>
+        <button id="refresh" type="button" title="刷新阅读量">
+          <svg class="icon"><use href="/icons.svg#refresh"/></svg>同步读数
+        </button>
+      </div>
+      <div class="mobile-total">
+        <span>累计阅读量 <strong data-total>—</strong></span>
+        <a href="#simulate">并发模拟<svg class="icon"><use href="/icons.svg#down"/></svg></a>
+      </div>
+      <p id="error" role="alert" hidden></p>
+      <ol id="ranking" aria-label="文章阅读量排名"></ol>
+      <p id="empty" hidden>没有找到相关文章，换个关键词试试。</p>
+      <article id="reader" hidden>
+        <h1></h1>
+        <div class="meta">
+          <span class="category"></span>
+          <span><svg class="icon"><use href="/icons.svg#eye"/></svg><b id="views">—</b> 次阅读</span>
+          <strong id="added" hidden>本次 +1</strong>
+        </div>
+        <p class="summary"></p>
+        <div class="prose"></div>
+        <a href="/" class="return"><svg class="icon"><use href="/icons.svg#back"/></svg>返回热门文章</a>
+      </article>
+    </div>
+
+    <aside>
+      <section class="total">
+        <h2>累计阅读量</h2>
+        <div><strong data-total>—</strong> 次</div>
+        <p><span id="article-count">—</span> 篇文章</p>
+        <svg aria-hidden="true"><use href="/covers.svg#stack"/></svg>
+      </section>
+      <form id="simulate">
+        <h2><svg class="icon"><use href="/icons.svg#bolt"/></svg>并发模拟</h2>
+        <fieldset id="controls" disabled>
+          <label for="target">目标文章</label>
+          <div class="select">
+            <select id="target" required></select>
+            <svg class="icon"><use href="/icons.svg#chevron"/></svg>
+          </div>
+          <fieldset class="amounts">
+            <legend>请求次数</legend>
+            <label><input type="radio" name="count" value="1">1</label>
+            <label><input type="radio" name="count" value="10" checked>10</label>
+            <label><input type="radio" name="count" value="50">50</label>
+            <label><input type="radio" name="count" value="100">100</label>
+          </fieldset>
+          <button class="primary" type="submit">
+            <svg class="icon"><use href="/icons.svg#play"/></svg><span>模拟 10 次阅读</span>
+          </button>
+        </fieldset>
+        <p id="outcome" role="status">模拟请求会计入真实阅读量</p>
+      </form>
+      <section class="command">
+        <h2><svg class="icon"><use href="/icons.svg#terminal"/></svg>Redis 命令</h2>
+        <code><b>ZINCRBY</b> learn:article:views 1 <span id="member">—</span></code>
+        <p>阅读量是分数，最后一个参数是文章 ID。</p>
+      </section>
+      <a href="/docs" target="_blank" rel="noopener" class="docs">
+        API 文档<svg class="icon"><use href="/icons.svg#external"/></svg>
+      </a>
+    </aside>
+  </main>
+
+  <template id="row">
+    <li>
+      <a class="row">
+        <span class="rank"></span>
+        <svg class="cover" aria-hidden="true"><use/></svg>
+        <div>
+          <h2></h2>
+          <p class="summary"></p>
+          <div class="meta">
+            <span class="category"></span>
+            <span><svg class="icon"><use href="/icons.svg#eye"/></svg><b class="count"></b> 次阅读</span>
+          </div>
+        </div>
+      </a>
+    </li>
+  </template>
+</body>
+</html>

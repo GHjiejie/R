@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <g id="circuit" fill="none" stroke="currentColor" stroke-width="1">
+      <path opacity=".32" d="m-10 85 31-16V50l40-20m-63 22L43 29V13L77-4M98 53l25-13V28l32-16M66 105l32-17h17l39-20m-23-17 23-12"/>
+      <g fill="currentColor" stroke="none" opacity=".6">
+        <circle cx="21" cy="50" r="2"/><circle cx="43" cy="29" r="2.5"/>
+        <circle cx="123" cy="28" r="2"/><circle cx="115" cy="88" r="2.5"/><circle cx="131" cy="51" r="2.5"/>
+      </g>
+    </g>
+    <g id="plate">
+      <path fill="currentColor" d="M-44 0v10q0 2 4 4L-5 31q5 2 10 0l35-17q4-2 4-4V0Z"/>
+      <path fill="#142c26" opacity=".17" d="M0 22v10q2 0 5-1l35-17q4-2 4-4V0Z"/>
+      <path d="M-41-3l36-17q5-2 10 0L41-3q6 3 0 6L5 21q-5 2-10 0L-41 3q-6-3 0-6Z"/>
+      <path d="m-42 2 37 19q5 2 10 0L42 2" fill="none" stroke="white" opacity=".45"/>
+    </g>
+  </defs>
+  <symbol id="stack" viewBox="0 0 190 164">
+    <g fill="none" stroke="#aac6a2">
+      <ellipse cx="111" cy="100" rx="78" ry="37" stroke-dasharray="3 4"/>
+      <path d="m18 74 103 48 69-34M32 132l94-45 68 33M70 162l123-62M68 24l123 62"/>
+      <path d="M62 60v47m98-47v47" stroke-dasharray="3 3"/>
+    </g>
+    <g fill="#80a87b">
+      <circle cx="18" cy="74" r="3"/><circle cx="32" cy="132" r="3"/>
+      <circle cx="68" cy="24" r="3"/><circle cx="145" cy="124.5" r="3"/>
+      <path d="M32 34h10m-5-5v10m126-11h12m-6-6v12" stroke="#80a87b" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(111 0) scale(1.15 1.08)">
+      <use href="#plate" y="88" fill="#84a982" color="#4b7656"/>
+      <use href="#plate" y="69" fill="#b5d0a3" color="#719c71"/>
+      <use href="#plate" y="50" fill="#eaf5d6" color="#98bc88"/>
+      <path d="m-39 50 39-19 39 19L0 69Z" stroke="#afcba3" fill="none"/>
+      <path d="m-16 50 14 6 19-9" stroke="#507c55" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+      <path d="m-14 45 12 5 11-5" stroke="#81a576" stroke-width="3.5" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="counter" viewBox="0 0 150 100">
+    <path fill="#f8e3d9" d="M0 0h150v100H0z"/>
+    <use href="#circuit" color="#d9856b"/>
+    <g transform="translate(75 0) scale(.85 .86)">
+      <use href="#plate" y="71" color="#ad392c" fill="#d95843"/>
+      <use href="#plate" y="54" color="#c44332" fill="#f27055"/>
+      <use href="#plate" y="37" color="#d34d36" fill="#fa8466"/>
+      <path fill="#fff7eb" d="m-24 38 9-4-8-4 6-3 9 4 8-4 7 3-9 5 9 4-6 3-9-4-9 4Zm29-9 10-5 5 3-6 3 17 8-7 3Z" transform="translate(-1 5)"/>
+    </g>
+  </symbol>
+  <symbol id="podium" viewBox="0 0 150 100">
+    <path fill="#dfeaf6" d="M0 0h150v100H0z"/>
+    <use href="#circuit" color="#7b9ec5"/>
+    <path fill="#719ace" d="M33 57h24v18L45 81l-12-6Z"/>
+    <path fill="#b5d6f8" d="m33 57 12-6 12 6-12 6Z"/>
+    <path fill="#577fb0" d="m45 63 12-6v18l-12 6Z"/>
+    <path fill="#6392cb" d="M63 43h24v35l-12 6-12-6Z"/>
+    <path fill="#a5c8f3" d="m63 43 12-6 12 6-12 6Z"/>
+    <path fill="#436c9c" d="m75 49 12-6v35l-12 6Z"/>
+    <path fill="#4979b8" d="M93 24h24v51l-12 6-12-6Z"/>
+    <path fill="#92b6e9" d="m93 24 12-6 12 6-12 6Z"/>
+    <path fill="#305983" d="m105 30 12-6v51l-12 6Z"/>
+    <path d="m32 43 18-14 12 2 24-16m-10 1 10-1-2 9" fill="none" stroke="#426795" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="clock" viewBox="0 0 150 100">
+    <path fill="#f9ebc9" d="M0 0h150v100H0z"/>
+    <use href="#circuit" color="#d5a24b"/>
+    <circle fill="#b17a31" cx="80" cy="53" r="33"/>
+    <circle fill="#e1a948" cx="73" cy="48" r="33"/>
+    <circle fill="#fff9e9" stroke="#f5cb7f" stroke-width="3" cx="73" cy="48" r="28"/>
+    <circle stroke="#bb8330" stroke-width="3.5" fill="none" stroke-dasharray="1.5 10.02" cx="73" cy="48" r="22"/>
+    <path d="m61 41 12 7 12-13" stroke="#83521c" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <path d="m73 48 6 16" stroke="#e17838" stroke-width="1.8"/>
+    <circle cx="73" cy="48" r="3.5" fill="#e17838"/>
+  </symbol>
+  <symbol id="cache" viewBox="0 0 150 100">
+    <path fill="#eae5f7" d="M0 0h150v100H0z"/>
+    <use href="#circuit" color="#9982ba"/>
+    <g id="cube">
+      <path d="m38 49 17-9 17 9v18l-17 9-17-9Z" fill="#9885c6"/>
+      <path d="m38 49 17-9 17 9-17 9Z" fill="#c5b7e9"/>
+      <path d="m55 58 17-9v18l-17 9Z" fill="#695793"/>
+    </g>
+    <use href="#cube" x="39"/>
+    <use href="#cube" x="19.5" y="11"/>
+    <path d="m57.5 22 17-9 17 9v18l-17 9-17-9Z" fill="#a391d6"/>
+    <path d="m57.5 22 17-9 17 9-17 9Z" fill="#d6ccf2"/>
+    <path d="m74.5 31 17-9v18l-17 9Z" fill="#7663a5"/>
+    <path d="M49 38V24m51 14V24M45 28l4-4 4 4m43 0 4-4 4 4" stroke="#846daa" stroke-width="1.75" fill="none"/>
+  </symbol>
+  <symbol id="disk" viewBox="0 0 150 100">
+    <path fill="#d9eee8" d="M0 0h150v100H0z"/>
+    <use href="#circuit" color="#649d93"/>
+    <g id="drive">
+      <path d="M45 55v14a30 12 0 0 0 60 0V55Z" fill="#498981"/>
+      <path d="M76 81q28-1 29-12V55H76Z" fill="#32746e"/>
+      <ellipse cx="75" cy="55" rx="30" ry="12" fill="#a3d4bf"/>
+      <circle cx="58" cy="70" r="2" fill="#fff"/>
+      <circle cx="65" cy="71.5" r="2" fill="#fff"/>
+    </g>
+    <use href="#drive" y="-18"/>
+    <use href="#drive" y="-36" transform="translate(0 4)"/>
+    <ellipse cx="75" cy="23" rx="22" ry="7" fill="none" stroke="#639c8c"/>
+  </symbol>
+  <symbol id="speed" viewBox="0 0 150 100">
+    <path fill="#f7e1d1" d="M0 0h150v100H0z"/>
+    <use href="#circuit" color="#d99963"/>
+    <path d="M43 76a40 40 0 1 1 64 0Z" fill="#b86337"/>
+    <path d="M41 71a40 40 0 1 1 64 0Z" fill="#e69357"/>
+    <path d="M44 66a34 34 0 1 1 58 0Z" fill="#fff6e5"/>
+    <path d="M48 53a25 25 0 0 1 50 0" fill="none" stroke="#dc8954" stroke-width="9" stroke-dasharray="3 4.5"/>
+    <path d="m69 49 29-18-21 25Z" fill="#a35031"/>
+    <circle cx="73" cy="53" r="6" fill="#b8552a"/>
+  </symbol>
+</svg>
